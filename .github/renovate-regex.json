@@ -2,7 +2,7 @@
   "mbs": {
     "renovate_datasource": "docker",
     "renovate_depname": "itzg/minecraft-bedrock-server",
-    "sha256": "sha256:d69fe0e4e1af551fcf3191800d35e4417002e89c5c69da07a03ead9585f58ed3",
-    "version": "2026.12.2"
+    "sha256": "sha256:5b7dc865d8fd767aa583c6e9ae3c9973af17e845a844853a10ca13d54889c65c",
+    "version": "2026.12.3"
   }
 }
